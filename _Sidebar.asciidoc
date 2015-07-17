@@ -1,4 +1,6 @@
+:repo: https://github.com/tamaracha/statistikwbt-client/wiki
+
 . Inhalte einpflegen
-.. [[Kapitel]]
-.. [[Subkapitel]]
+.. link:{repo}/kapitel[Kapitel]]
+.. link:{repo}/subkapitel[Subkapitel]
 . Frontend anpassen
