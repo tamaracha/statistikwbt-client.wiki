@@ -1,6 +1,9 @@
-:repo: https://github.com/tamaracha/statistikwbt-client/wiki
+:repo: https://github.com/tamaracha/statistikwbt-client/wiki/
 
 . Inhalte einpflegen
-.. link:{repo}/kapitel[Kapitel]
-.. link:{repo}/subkapitel[Subkapitel]
+.. {repo}autorenmodus[Allgemeines zum Autorenmodus]
+.. {repo}kapitel[Kapitel]
+.. {repo}subkapitel[Subkapitel]
+.. {repo}testaufgaben[Testaufgaben]
+.. {repo}vega[Vega-Grafiken]
 . Frontend anpassen
