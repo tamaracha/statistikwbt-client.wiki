@@ -1,1 +1,7 @@
-Willkommen beim Wiki des Statistik-WBT-Frontends.
+= Willkommen
+Tamara Cook <tamara.cook@icloud.com>
+:statistik-server: https://github.com/tamaracha/statistikwbt-server
+
+In diesem Wiki ist dokumentiert, wie man die Inhalte des Statistik-WBT editiert und Anpassungen am Frontend vornimmt. Themen, die das serverseitige Backend betreffen, wurden in das betreffende {statistikwbt-server}[Repository] ausgelagert.
+
+Um die Autorenfunktionen nutzen zu können, musst du dich mit einem Benutzer am WBT anmelden, der Autorenrechte besitzt. Bitte mich einfach darum, deinen User hochzustufen. Wenn ich das getan habe, musst du dich einmal ab- und wieder anmelden, dann bist du mit Autorenrechten unterwegs und es kann losgehen.
