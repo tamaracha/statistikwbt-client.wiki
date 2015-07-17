@@ -1,2 +1,4 @@
 . Inhalte einpflegen
+.. [[Kapitel]]
+.. [[Subkapitel]]
 . Frontend anpassen
