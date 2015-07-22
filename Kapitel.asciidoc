@@ -1,2 +1,21 @@
 = Kapitel
 Tamara Cook <tamara.cook@icloud.com>
+
+Die Lerninhalte werden mittels Kapitel strukturiert. Ein Kapitel verfügt über Subkapitel und Testaufgaben.
+
+== Neues Kapitel anlegen
+Der Reiter „Kapitel“ führt direkt zu der Möglichkeit, ein neues Kapitel anzulegen. Hierzu kann man das Einblendmenü unberührt lassen und braucht nur die Felder mit den Grunddaten auszufüllen.
+
+* Ein Titel muss angegeben werden. Er erscheint unter „Inhalte“ in der Navigation und als Überschrift.
+* Ein Untertitel kann optional angegeben werden. Er erscheint unter „Inhalte“ neben der Kapitelüberschrift und dient dazu, das Kapitel zu charakterisieren.
+* Wenn es andere Kapitel gibt, deren Kenntnis zum Bearbeiten dieses Kapitels sinnvoll ist, können sie als Voraussetzungen angegeben werden.
+* Eine Beschreibung muss angegeben werden. Sie erscheint, wenn man unter „Inhalte“ ein Kapitel ausgewählt hat als eine Art Einleitung. Sie kann in markdown formatiert werden.
+
+Solange die Eingaben unvollständig sind, kann man den Button „anlegen“ nicht klicken. Er wird aber aktiv, sobald die Eingaben valide sind.
+
+== Kapitel bearbeiten
+Wird mit dem Einblendmenü oben ein Kapitel ausgewählt, erscheinen die Optionen, dieses Kapitel unter „Inhalte“ anzuschauen, im Autorenmodus zu bearbeiten oder zu löschen. Wählt man bearbeiten, gibt es drei Reiter:
+
+* Unter „Grunddaten“ kann man die beim Erstellen gemachten Eingaben ändern. Hier gibt es keinen Button, die Eingaben laden sich selbst hoch.
+* Subkapitel
+* Testaufgaben

@@ -2,7 +2,7 @@
 :pandoc: http://johnmacfarlane.net/pandoc/
 :pandoc-markdown: http://johnmacfarlane.net/pandoc/demo/example9/pandocs-markdown.html
 
-Der https://t-cook.de/statistikwbt/author[Autorenmodus] ermöglicht das Editieren von WBT-Inhalten ohne spezielles Setup, direkt über das WBT.
+Der https://t-cook.de/statistikwbt/author[Autorenmodus] ermöglicht das Editieren von WBT-Inhalten ohne spezielles Setup, direkt über das WBT. Bislang stehen die Kategorien „Kapitel“ und „Vega“ zur Verfügung.
 
 == Formatierungen und Auszeichnungen
 Eingefügte Texte dürfen Markdown-Formatierungen enthalten. Markdown ist eine im Web sehr populäre, wenn auch ziemlich fragmentierte Auszeichnungssprache um schnell und unkompliziert Texte zu formatieren. Hier kommt die Variante von {pandoc}[Pandoc] zum Einsatz, welches auch zum Erzeugen der Downloads genutzt wird. Dort ist sehr schön {pandoc-markdown}[zusammengestellt], welche Formatierungen wie erzeugt werden können. Wenn ein Eingabefeld Markdown unterstützt, hat es eine Markdown-Vorschaufunktion.

@@ -1,0 +1,14 @@
+= Subkapitel
+Tamara Cook <tamara.cook@icloud.com>
+
+Wie Kapitel können auch Subkapitel erstellt, bearbeitet und gelöscht werden. Zusätzlich kann die Reihenfolge der Subkapitel in einem kapitel angepasst werden.
+
+== Subkapitel anlegen
+Beim bearbeiten eines Kapitels im Autorenmodus kann unter dem Reiter „Subkapitel“ ein neues Subkapitel erstellt werden.
+
+* Ein Titel muss angegeben werden. Er erscheint unter „Inhalte“ als Überschrift und in der vertikalen Subnavigation.
+* Ein Subtitel ist optional. Er wird als Teil der Überschrift, getrennt durch einen Doppelpunkt, angezeigt.
+* Ein Text muss angegeben werden. Er kann in Markdown formatiert sein und ist der eigentliche Inhalt.
+
+== Subkapitel bearbeiten
+Wählt man im EinblendMenü ein Subkapitel, kann man es in der Reihenfolge hoch oder runter bewegen, bearbeiten oder löschen. Aktuell können die Grunddaten geändert werden, Beispiele und Extras sind jedoch noch nicht implementiert. Auch hier werden die Änderungen an den Grunddaten von selbst beim Eingeben hochgeladen.
